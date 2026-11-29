@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "FeedbackMachine"
+version = "0.1.0"
+description = "Model environmental feedback loops in Life Cycle Assessment, dynamically and prospectively, on top of Brightway, bw_timex and premise."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Pierre Jouannais", email = "jouannais.pierre@gmail.com" },
+]
+keywords = [
+    "LCA",
+    "life cycle assessment",
+    "brightway",
+    "bw_timex",
+    "premise",
+    "environmental feedbacks",
+    "prospective LCA",
+    "dynamic LCA",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "python-dateutil",
+    "bw2data",
+    "bw2calc",
+    "bw_timex",
+    "bw_temporalis",
+    "dynamic_characterization>=1.4.2",
+]
+
+[project.optional-dependencies]
+# Building prospective background databases requires premise (heavy, key-gated).
+prospective = [
+    "premise",
+]
+# Optional progress bar for FeedbackMachine.propagate(progress=True).
+progress = [
+    "tqdm",
+]
+# Analysis/plotting functions in FeedbackMachine.plotting.
+plotting = [
+    "matplotlib",
+]
+# Running independent scenario batches in parallel (see examples/demonstration_batch_parallel.ipynb).
+parallel = [
+    "ray",
+]
+dev = [
+    "pytest",
+    "tqdm",
+    "matplotlib",
+]
+
+[project.urls]
+Homepage = "https://github.com/PJGilmw/FeedbackMachine"
+Repository = "https://github.com/PJGilmw/FeedbackMachine"
+Issues = "https://github.com/PJGilmw/FeedbackMachine/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["FeedbackMachine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
