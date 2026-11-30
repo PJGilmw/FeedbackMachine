@@ -17,7 +17,10 @@ rigorously separates **endogenous** effects (attributable to the initial emissio
 from **exogenous** system dynamics using partial derivatives within a matrix-based
 LCA formulation, which lets multiple feedback loops interact consistently.
 
-This package is introduced and supported by the academic publication : **FeedbackMachine: A general computing framework for feedback-aware LCA characterization factors (Jouannais. P, under review)**
+This package is introduced and supported by the academic publication: **FeedbackMachine: A general computing framework for feedback-aware LCA characterization factors (Jouannais. P, under review)**
+
+The demonstration example in the publication is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb). 
+
 ## Installation
 
 ```bash
