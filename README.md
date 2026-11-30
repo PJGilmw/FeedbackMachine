@@ -86,7 +86,7 @@ See the full worked example — including building the initialization databases,
 response functions, exogenous trajectories, and premise prospective databases —
 in [`examples/demonstration_quickstart.ipynb`](examples/demonstration.ipynb).
 
-The demonstration example is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb). The healthcare sector are computed with 
+The demonstration example in the publication is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb). The healthcare sector are computed with 
 [`examples/exiobase_health_FR_air_emissions.ipynb`](examples/exiobase_health_FR_air_emissions.ipynb)
 
 ## Examples
