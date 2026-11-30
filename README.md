@@ -86,17 +86,16 @@ See the full worked example — including building the initialization databases,
 response functions, exogenous trajectories, and premise prospective databases —
 in [`examples/demonstration_quickstart.ipynb`](examples/demonstration.ipynb).
 
-The demonstration example is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb).
+The demonstration example is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb). The healthcare sector are computed with 
+[`examples/exiobase_health_FR_air_emissions.ipynb`](examples/exiobase_health_FR_air_emissions.ipynb)
 
 ## Examples
 
-The [`examples/`](examples/) folder contains notebooks (outputs cleared):
+The [`examples/`](examples/) folder contains notebooks:
 
-- `demonstration.ipynb` — full walkthrough of the framework.
+
 - `demonstration_quickstart.ipynb` — minimal single-feedback run.
-- `demonstration_two_feedbacks.ipynb`, `demonstration_three_feedbacks.ipynb`,
-  `demonstration_merged_feedbacks.ipynb`, `demonstration_many_feedbacks.ipynb` —
-  multiple coupled feedbacks.
+
 - `demonstration_two_feedbacks_pGWP.ipynb` — the two-feedbacks case with prospective
   pGWP characterization (MESSAGE SSP2-4.5).
 - `demonstration_batch_parallel.ipynb` — running scenario batches in parallel with
@@ -138,13 +137,6 @@ why each process needs its own Brightway project, not a shared one):
   into one, detecting keys that collide across batches.
 - `delete_project_copies` — clean up batch project copies afterward.
 
-> **Safety note.** Never call these functions from more than one process
-> against the same source project at the same time — they call
-> `bd.projects.set_current` internally, the exact call documented as unsafe
-> for concurrent, cross-process use in `machine_faster.py`'s module
-> docstring. Call them once, from a single script, before spawning workers
-> and again after they finish; it is the resulting project *copies* that are
-> then safe to use concurrently, not these functions themselves.
 
 
 ## Tests

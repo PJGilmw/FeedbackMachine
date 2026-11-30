@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "FeedbackMachine"
-version = "0.1.0"
+version = "0.1.1"
 description = "Model environmental feedback loops in Life Cycle Assessment, dynamically and prospectively, on top of Brightway, bw_timex and premise."
 readme = "README.md"
 license = { file = "LICENSE" }
