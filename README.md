@@ -30,7 +30,27 @@ The demonstration example in the publication is supported by [`examples/demonstr
 pip install FeedbackMachine
 ```
 
-or, from source:
+FeedbackMachine is distributed through PyPI only: some of its dependencies
+(`bw_timex`, `bw_temporalis`, `dynamic_characterization`) are not on conda-forge, and
+all of them are on PyPI.
+
+### In a conda / mamba environment
+
+Most Brightway users work in conda environments. Create one with conda, then install
+FeedbackMachine with pip inside it (pip installs the Brightway dependencies too):
+
+```bash
+conda create -n feedbackmachine -c conda-forge python=3.12 pip
+conda activate feedbackmachine
+pip install "FeedbackMachine[plotting,progress]"
+```
+
+Add `ipykernel` (`conda install -c conda-forge ipykernel`) to run the example
+notebooks. To reproduce the full environment used for the examples, including premise
+and ray, use [`environment.yml`](environment.yml) from a clone of the repository:
+`conda env create -f environment.yml`.
+
+### From source
 
 ```bash
 git clone https://github.com/PJGilmw/FeedbackMachine.git

@@ -4,8 +4,8 @@
 #   mamba activate feedbackmachine
 #
 # Run from the repository root: FeedbackMachine itself is installed from this folder
-# in editable mode (last line). Once the package is on PyPI, "-e ." can be replaced
-# by "FeedbackMachine".
+# in editable mode (last line). To use the released version from PyPI instead, replace
+# "-e ." by "FeedbackMachine".
 name: feedbackmachine
 channels:
   - conda-forge
