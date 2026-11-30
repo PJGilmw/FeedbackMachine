@@ -45,10 +45,11 @@ conda activate feedbackmachine
 pip install "FeedbackMachine[plotting,progress]"
 ```
 
-Add `ipykernel` (`conda install -c conda-forge ipykernel`) to run the example
-notebooks. To reproduce the full environment used for the examples, including premise
-and ray, use [`environment.yml`](environment.yml) from a clone of the repository:
-`conda env create -f environment.yml`.
+Optional extras: `prospective` (premise, to build prospective background databases;
+heavy, and gated by a key you request from the premise authors) and `parallel` (ray,
+for parallel batches). For example
+`pip install "FeedbackMachine[plotting,progress,prospective,parallel]"`. To run the
+example notebooks, also install a Jupyter kernel: `pip install ipykernel`.
 
 ### From source
 
@@ -58,12 +59,9 @@ cd FeedbackMachine
 pip install -e .
 ```
 
-To also build prospective background databases with premise (heavy, and gated by
-a key you request from the premise authors):
-
-```bash
-pip install -e ".[prospective]"
-```
+The same extras apply (e.g. `pip install -e ".[prospective,parallel]"`). To reproduce
+the full environment used for the examples, use [`environment.yml`](environment.yml)
+from the root of the clone: `conda env create -f environment.yml`.
 
 For development (tests):
 
