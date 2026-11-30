@@ -6,10 +6,7 @@ prospectively — on top of [Brightway](https://docs.brightway.dev/),
 [premise](https://github.com/polca/premise).**
 
 Life Cycle Assessment has traditionally relied on a strict separation between the
-environment and the economy. Weidema et al. (2018) proposed relaxing this boundary
-and unifying economic activities and environmental mechanisms within an extended
-techno-biosphere matrix, so that environmental feedbacks become input/output flows
-between environmental mechanisms and economic activities: emissions trigger
+environment and the economy. This package breaks this boundary to compute feedback-aware CF: emissions trigger
 environmental mechanisms, which in turn generate feedback flows back to the
 technosphere, closing the loop.
 
@@ -20,6 +17,7 @@ rigorously separates **endogenous** effects (attributable to the initial emissio
 from **exogenous** system dynamics using partial derivatives within a matrix-based
 LCA formulation, which lets multiple feedback loops interact consistently.
 
+This package is introduced and supported by the academic publication : **FeedbackMachine: A general computing framework for feedback-aware LCA characterization factors (Jouannais. P, under review)**
 ## Installation
 
 ```bash
@@ -52,7 +50,7 @@ pip install -e ".[dev]"
 - Python ≥ 3.10
 - A Brightway 2.5 project (`bw2data`, `bw2calc`), with a biosphere database and, for
   realistic use, ecoinvent and premise-built prospective databases.
-- `bw_timex`, `bw_temporalis`, `dynamic_characterization` for the dynamic/temporal
+- `bw_timex`, `bw_temporalis`, `dynamic_characterization`>1.4.2 for the dynamic/temporal
   inventory and characterization.
 
 `premise` is an **optional** dependency: it is only needed to generate the
@@ -86,7 +84,9 @@ machine.compute_impact_feedback_dynamic(perturbation_amount, metric, method)
 
 See the full worked example — including building the initialization databases,
 response functions, exogenous trajectories, and premise prospective databases —
-in [`examples/demonstration.ipynb`](examples/demonstration.ipynb).
+in [`examples/demonstration_quickstart.ipynb`](examples/demonstration.ipynb).
+
+The demonstration example is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb).
 
 ## Examples
 
@@ -146,9 +146,6 @@ why each process needs its own Brightway project, not a shared one):
 > and again after they finish; it is the resulting project *copies* that are
 > then safe to use concurrently, not these functions themselves.
 
-> **Deprecation note.** The classes were previously named `Feedback_machine` and
-> `Feedback_Matrix_Generator`. These names still work as aliases but are
-> deprecated; use `FeedbackMachine` and `FeedbackMatrixGenerator`.
 
 ## Tests
 
@@ -158,20 +155,10 @@ The response/modulation utilities are covered by a Brightway-free test suite:
 pytest
 ```
 
-(The full end-to-end propagation needs a configured Brightway project with
-ecoinvent + premise databases and is demonstrated in the notebook.)
 
 ## Citation & references
 
-If you use this package, please cite the underlying frameworks and the
-methodological references it builds on:
-
-- Weidema, B. P. et al. (2018) — extended techno-biosphere matrix.
-- Müller, J. et al. (2025) — `bw_timex`, time-explicit LCA.
-- Sacchi, R. et al. (2022) — `premise`, prospective LCA databases.
-- Maes et al. (2023) — marginal consequential prospective databases.
-- Barbosa Watanabe & Cherubini (2026) — prospective dynamic GTP factors.
-- Rosenzweig, C. et al. (2014) — global gridded crop models.
+If you use this package, please cite the underlying academic works.
 
 ## License
 
