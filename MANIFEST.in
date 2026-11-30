@@ -1,0 +1,4 @@
+# Keep the example notebooks and their input data out of the source distribution
+# (they stay on GitHub only). The wheel never contains them: it ships src/FeedbackMachine only.
+prune examples
+global-exclude *.ipynb
