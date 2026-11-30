@@ -1,0 +1,46 @@
+# Environment for FeedbackMachine and its example notebooks.
+#
+#   mamba env create -f environment.yml      (or: conda env create -f environment.yml)
+#   mamba activate feedbackmachine
+#
+# Run from the repository root: FeedbackMachine itself is installed from this folder
+# in editable mode (last line). Once the package is on PyPI, "-e ." can be replaced
+# by "FeedbackMachine".
+name: feedbackmachine
+channels:
+  - conda-forge
+  - cmutel     # brightway25, bw_temporalis, bw_graph_tools
+  - diepers    # bw_timex, dynamic_characterization
+dependencies:
+  - python=3.12
+  - pip
+
+  # Core dependencies of FeedbackMachine
+  - numpy
+  - scipy
+  - pandas
+  - python-dateutil
+  - bw2data>=4
+  - bw2calc>=2
+  - bw_temporalis>=1.2
+  - bw_timex>=1.2
+  - dynamic_characterization>=1.4.2
+
+  # Brightway stack (importers, used to build and load databases in the notebooks)
+  - brightway25
+  - bw2io
+
+  # Optional features: plotting, progress bar, logging control in the notebooks
+  - matplotlib
+  - tqdm
+  - loguru
+
+  # Jupyter kernel for the example notebooks
+  - ipykernel
+
+  - pip:
+      # Prospective databases (premise) and parallel batches (ray)
+      - premise
+      - ray
+      # FeedbackMachine itself (editable install from this repository)
+      - -e .
