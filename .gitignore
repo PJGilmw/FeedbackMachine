@@ -29,6 +29,7 @@ Thumbs.db
 
 # Generated example run output
 examples/quickstart_results/
+examples/quickstart_dummy_results/
 
 # Local assistant / editor config (not part of the package)
 .claude/

@@ -89,8 +89,11 @@ machine.compute_impact_feedback_dynamic(perturbation_amount, metric, method)
 ```
 
 See the full worked example — including building the initialization databases,
-response functions, exogenous trajectories, and premise prospective databases —
-in [`examples/demonstration_quickstart.ipynb`](examples/demonstration.ipynb).
+response functions and exogenous trajectories — in
+[`examples/demonstration_quickstart.ipynb`](examples/demonstration_quickstart.ipynb),
+which runs on small dummy databases and needs neither ecoinvent nor premise. The same
+scenario against ecoinvent and premise prospective databases is in
+[`examples/demonstration_quickstart_with_ecoinvent.ipynb`](examples/demonstration_quickstart_with_ecoinvent.ipynb).
 
 The demonstration example in the publication is supported by [`examples/demonstration_two_feedbacks_pGWP.ipynb`](examples/demonstration_two_feedbacks_pGWP.ipynb). The healthcare sector are computed with 
 [`examples/exiobase_health_FR_air_emissions.ipynb`](examples/exiobase_health_FR_air_emissions.ipynb)
@@ -100,7 +103,10 @@ The demonstration example in the publication is supported by [`examples/demonstr
 The [`examples/`](examples/) folder contains notebooks:
 
 
-- `demonstration_quickstart.ipynb` — minimal single-feedback run.
+- `demonstration_quickstart.ipynb` — two-feedback walkthrough on dummy databases
+  (no ecoinvent or premise needed).
+- `demonstration_quickstart_with_ecoinvent.ipynb` — the same walkthrough on ecoinvent
+  and premise prospective databases.
 
 - `demonstration_two_feedbacks_pGWP.ipynb` — the two-feedbacks case with prospective
   pGWP characterization (MESSAGE SSP2-4.5).
@@ -112,7 +118,8 @@ The [`examples/`](examples/) folder contains notebooks:
 - `exiobase_health_FR_air_emissions.ipynb` — derives the EXIOBASE emission profile
   used in the two-feedbacks examples (results in `exiobase_health_FR_results/`).
 
-Most notebooks need a Brightway project with ecoinvent and premise databases, and
+Apart from `demonstration_quickstart.ipynb` and `verification_trivial_cases.ipynb`,
+most notebooks need a Brightway project with ecoinvent and premise databases, and
 some read external input data (temperature trajectories, REMIND scenarios, yield
 sensitivities) from local paths that you must adapt.
 
