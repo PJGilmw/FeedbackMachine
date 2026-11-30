@@ -1,5 +1,8 @@
 # FeedbackMachine
 
+[![DOI](https://zenodo.org/badge/github/1477703651.svg)](https://doi.org/10.5281/zenodo.24690159)
+
+
 **Model environmental feedback loops in Life Cycle Assessment — dynamically and
 prospectively — on top of [Brightway](https://docs.brightway.dev/),
 [bw_timex](https://docs.brightway.dev/projects/bw-timex/) and
