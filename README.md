@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PJGilmw/FeedbackMachine/main/logo_vector.svg" alt="FeedbackMachine logo" width="180">
+</p>
+
 # FeedbackMachine
 
 [![DOI](https://zenodo.org/badge/github/1477703651.svg)](https://doi.org/10.5281/zenodo.24690159)
